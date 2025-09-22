@@ -23,6 +23,7 @@ setup(
             'tangent_bug_node = turtlebot_bug.tangent_bug_node:main',
             'zero_bug_node = turtlebot_bug.zero_bug_node:main',
             'one_bug_node = turtlebot_bug.one_bug_node:main',
+            'improved_tangent_bug_node = turtlebot_bug.improved_tangent_bug_node:main',
         ],
     },
 )

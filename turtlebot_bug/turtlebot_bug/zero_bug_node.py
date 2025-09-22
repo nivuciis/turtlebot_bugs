@@ -9,7 +9,7 @@ import math
 GOAL_X = 7.0
 GOAL_Y = -4.5
 GOAL_TOLERANCE = 0.25
-CLEAR_DIST = 0.4
+CLEAR_DIST = 0.3
 LINEAR_SPEED = 0.15
 ANGULAR_SPEED = 0.4
 TIMER_PERIOD = 0.1
@@ -80,7 +80,10 @@ class Bug0(Node):
     def is_path_clear(self):
         if not self.scan or not self.robot_pose:
             return False
-        angle = self.angle_to_goal()
+        if self.angle_to_goal() >= 0 :
+            angle = self.angle_to_goal() + 0.2  # Slightly to the right
+        else:
+            angle = self.angle_to_goal() - 0.2  # Slightly to the left
         idx = int((angle - self.scan.angle_min) / self.scan.angle_increment)
         idx = max(0, min(idx, len(self.scan.ranges)-1))
         dist = self.scan.ranges[idx]

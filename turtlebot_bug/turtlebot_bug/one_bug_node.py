@@ -9,7 +9,7 @@ import math
 GOAL_X = 7.0
 GOAL_Y = -4.5
 GOAL_TOLERANCE = 0.25
-CLEAR_DIST = 0.2 #Changed from 0.4 to 0.2 so the robot can get pass to narrow spaces
+CLEAR_DIST = 0.4 #Changed from 0.4 to 0.2 so the robot can get pass to narrow spaces
 LINEAR_SPEED = 0.15
 ANGULAR_SPEED = 0.4
 TIMER_PERIOD = 0.1
